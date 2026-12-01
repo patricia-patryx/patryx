@@ -23,7 +23,9 @@ O site é publicado pelo Cloudflare Pages da Patryx, sem etapa de build.
 
 - Os arquivos `_redirects` e `_headers` são do Beto e ficam só no repositório de publicação. **Não os crie nem os altere aqui**: eles protegem o app.
 - O `_redirects` dele libera os caminhos do site e manda todo o resto para o app. Caminho novo (como `/assets/`) só funciona depois que o Beto o liberar.
-- A política de segurança (CSP) só aceita arquivos do próprio site: nada de `<style>`, `style="..."`, `<script>` embutido, fontes ou scripts externos.
+- **Sem scripts.** O menu do celular usa uma caixa de seleção nativa, o diagrama do Método usa opções nativas (rádio) com CSS, e as ilustrações mostram o quadro final, sem animação.
+- A política de segurança (CSP) só aceita arquivos do próprio site: nada de `<style>`, `style="..."`, `<script>`, fontes ou recursos externos.
+- Cada arquivo em `assets/` precisa de uma exceção exata no `_redirects` e na regra do Cloudflare, aplicada pelo Beto. Arquivo novo ou renomeado: peça a liberação antes de publicar.
 - `quem-somos/index.html` só leva à seção Quem conduz da página inicial (o conteúdo foi para lá).
 - `vercel.json` vale só para a publicação antiga na Vercel (patryx.vercel.app).
 

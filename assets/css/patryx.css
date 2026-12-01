@@ -480,3 +480,41 @@ strong,b{font-weight:500}
 }
 /* Encaixe obrigatório onde todos os blocos cabem na tela */
 @media (min-width:1051px) and (min-height:700px){html{scroll-snap-type:y mandatory}}
+
+/* ============================================================
+   Sem scripts: menu, diagrama do método e ilustrações
+   ============================================================ */
+/* Controles nativos escondidos visualmente, mas acessíveis pelo teclado */
+.menu-toggle,.fase-radio{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;opacity:0}
+
+/* Menu do celular: caixa de seleção nativa */
+.menu{cursor:pointer}
+.menu-toggle:checked~.nav{display:grid;gap:0}
+.menu-toggle:checked+.menu::after{height:0;border-bottom:0}
+.menu-toggle:focus-visible+.menu{outline:2px solid #bd7445;outline-offset:5px}
+
+/* Diagrama do método: opções nativas + CSS */
+.method .step{cursor:pointer}
+#fase-diagnostico:checked~.track label[for=fase-diagnostico] .step-key,
+#fase-devolutiva:checked~.track label[for=fase-devolutiva] .step-key,
+#fase-plano:checked~.track label[for=fase-plano] .step-key,
+#fase-acoes:checked~.track label[for=fase-acoes] .step-key,
+#fase-remedicao:checked~.track label[for=fase-remedicao] .step-key{background:#fdf4e8;transform:rotate(-12deg) scale(1.08);outline:2px solid #e8ad83}
+#fase-diagnostico:focus-visible~.track label[for=fase-diagnostico],
+#fase-devolutiva:focus-visible~.track label[for=fase-devolutiva],
+#fase-plano:focus-visible~.track label[for=fase-plano],
+#fase-acoes:focus-visible~.track label[for=fase-acoes],
+#fase-remedicao:focus-visible~.track label[for=fase-remedicao]{outline:2px solid #bd7445;outline-offset:4px}
+.fase-painel{display:none}
+#fase-diagnostico:checked~.detail [data-fase=diagnostico],
+#fase-devolutiva:checked~.detail [data-fase=devolutiva],
+#fase-plano:checked~.detail [data-fase=plano],
+#fase-acoes:checked~.detail [data-fase=acoes],
+#fase-remedicao:checked~.detail [data-fase=remedicao]{display:contents}
+.return .return-btn{display:inline-flex;align-items:center;gap:9px;padding:8px 0;cursor:pointer}
+.return .return-btn:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* Ilustrações: quadro final, sem animação */
+.px-motion{display:none}
+.px-still{display:inline}
+.px-serra *,.px-radar *{animation:none}
