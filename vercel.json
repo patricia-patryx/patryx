@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/quem-somos", "destination": "/#patricia", "permanent": true },
+    { "source": "/quem-somos/", "destination": "/#patricia", "permanent": true },
+    {
+      "source": "/:path((?!$|index\\.html$|metodologia(?:/|$)|nr-1(?:/|$)|assets/|_vercel/|quem-somos).*)",
+      "destination": "https://app.patryx.com.br/:path",
+      "permanent": true
+    }
+  ]
+}
