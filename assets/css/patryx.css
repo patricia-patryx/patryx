@@ -405,3 +405,10 @@ strong,b{font-weight:500}
 .depoimento figcaption span{color:var(--copper)}
 .depo-convite{margin-top:28px;font-size:.92rem;color:#44574d;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .depo-convite .link{color:var(--copper)}
+
+/* Diagramas animados (movidos do HTML para atender à política de segurança, CSP) */
+/* origem: index.html */
+@media(prefers-reduced-motion:reduce){.px-motion{display:none}}@media(prefers-reduced-motion:no-preference){.px-still{display:none}}.px-stars{animation:px-twinkle 3.2s ease-in-out infinite}.px-drift{stroke-dasharray:4 6;animation:px-drift 2.2s linear infinite}@keyframes px-twinkle{0%,100%{opacity:.25}50%{opacity:.9}}@keyframes px-drift{to{stroke-dashoffset:-20}}@media(prefers-reduced-motion:reduce){.px-stars,.px-drift{animation:none}}
+/* origem: metodologia/index.html */
+@media(prefers-reduced-motion:reduce){.px-motion{display:none}}@media(prefers-reduced-motion:no-preference){.px-still{display:none}}.px-orbit{transform-origin:260px 183px;animation:px-orbit 48s linear infinite}.px-focus-ring{animation:px-focus 2.6s ease-in-out infinite}.px-focus-dot{animation:px-focus 1.6s ease-in-out infinite}@keyframes px-orbit{to{transform:rotate(360deg)}}@keyframes px-focus{0%,100%{stroke-opacity:.55}50%{stroke-opacity:.18}}@media(prefers-reduced-motion:reduce){.px-orbit,.px-focus-ring,.px-focus-dot{animation:none}}
+.px-d0{animation-delay:0s}.px-d1{animation-delay:1.1s}.px-d2{animation-delay:2.1s}

@@ -17,11 +17,15 @@ python3 -m http.server 8000
 
 Abra http://localhost:8000.
 
+## Publicação (Cloudflare Pages)
+
+O site é publicado pelo Cloudflare Pages da Patryx, sem etapa de build: a pasta publicada é a raiz deste repositório.
+
+- `_redirects`: libera as páginas do site e manda todo o resto para o app `app.patryx.com.br`, mantendo o caminho (links antigos de clientes continuam funcionando). `/quem-somos` leva à seção Quem conduz.
+- `_headers`: cabeçalhos de segurança. A política (CSP) só aceita arquivos do próprio site: nada de `<style>`, `style="..."`, `<script>` embutido, fontes ou scripts externos.
+- Página ou pasta nova na raiz: acrescente a linha correspondente com `200` no `_redirects`, antes da regra geral; senão o endereço vai para o app.
+- `vercel.json` vale só para a publicação antiga na Vercel (patryx.vercel.app).
+
 ## Aplicativo (app.patryx.com.br)
 
-O aplicativo do Beto fica em `app.patryx.com.br` e não faz parte deste repositório.
-
-- Check gratuito, área do cliente, depoimento, Política de Privacidade e Termos de Uso são páginas do app; o site só aponta para elas.
-- `vercel.json` manda para o app, mantendo o caminho, todo endereço que não seja página deste site (ex.: `/check`, `/responder/...`). Assim os links antigos enviados a clientes continuam funcionando.
-- `/quem-somos` leva à seção Quem conduz da página inicial.
-- Ao criar uma página ou pasta nova na raiz, inclua o nome dela na exceção da regra em `vercel.json`; senão o endereço vai para o app.
+O aplicativo fica em `app.patryx.com.br`, fora deste repositório, e não é alterado por ele. Check gratuito, área do cliente, depoimento, Política de Privacidade e Termos de Uso são páginas do app; o site só aponta para elas.

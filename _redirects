@@ -1,0 +1,18 @@
+# PATRYX: regras do Cloudflare Pages
+# 1) Páginas do site: liberadas (200) para não caírem na regra geral.
+# 2) /quem-somos agora é a seção Quem conduz da página inicial.
+# 3) Todo o resto vai para o app, mantendo o caminho (links antigos de clientes).
+# Página ou pasta nova na raiz do site: acrescente uma linha 200 aqui, antes da regra geral.
+
+/quem-somos        /#patricia            301
+/quem-somos/       /#patricia            301
+/index.html        /                     301
+/metodologia       /metodologia/         301
+/nr-1              /nr-1/                301
+
+/                  /                     200
+/metodologia/*     /metodologia/:splat   200
+/nr-1/*            /nr-1/:splat          200
+/assets/*          /assets/:splat        200
+
+/*                 https://app.patryx.com.br/:splat   301
