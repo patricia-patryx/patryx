@@ -384,3 +384,24 @@ strong,b{font-weight:500}
     align-items:baseline;
   }
 }
+/* Quem conduz: biografia completa */
+.person-copy .bio{max-width:560px}
+.person-copy .bio p+p{margin-top:12px}
+.person-copy .credential{margin-top:14px}
+.person-copy .bio{margin-top:22px}
+.person-quote{margin:26px 0 0;padding-left:18px;border-left:1px solid var(--copper);max-width:520px;font:italic 400 clamp(1.15rem,1.7vw,1.45rem)/var(--lh-subtitle) var(--serif);color:var(--forest)}
+.person .split{align-items:start}
+/* Depoimentos */
+.testimonials{background:var(--linen);padding:clamp(64px,8vw,110px) 0}
+.testimonials h2{margin-top:16px}
+.testimonials h2 em{color:var(--copper)}
+.depo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:24px;margin-top:40px}
+.depoimento{margin:0;position:relative;padding:clamp(28px,4vw,48px);background:var(--paper);border-top:2px solid var(--copper);max-width:860px}
+.depoimento::before{content:"“";position:absolute;top:6px;right:24px;font:400 6rem/1 var(--serif);color:#e6cbb3}
+.depoimento blockquote{margin:0}
+.depoimento blockquote p{position:relative;font:400 clamp(1.08rem,1.5vw,1.3rem)/var(--lh-body) var(--serif);color:#2f4136}
+.depoimento figcaption{display:flex;flex-direction:column;gap:2px;margin-top:22px;font-size:.86rem}
+.depoimento figcaption strong{font-weight:500;color:var(--forest)}
+.depoimento figcaption span{color:var(--copper)}
+.depo-convite{margin-top:28px;font-size:.92rem;color:#44574d;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.depo-convite .link{color:var(--copper)}
