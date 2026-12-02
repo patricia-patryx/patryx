@@ -1,3 +1,8 @@
+> ⚠️ **Repositório desativado (02/12/2026).**
+> O site oficial da PATRYX agora está em **[patryx-git/patryx-site](https://github.com/patryx-git/patryx-site)** e é publicado pelo Cloudflare Pages em **https://patryx.com.br**.
+> **Não edite este repositório**: as mudanças daqui não vão para o ar. A publicação antiga na Vercel (patryx.vercel.app) foi pausada.
+> Este repositório fica só como histórico do desenvolvimento do site.
+
 # PATRYX
 
 Site estático da PATRYX, publicado na [Vercel](https://vercel.com). Não há etapa de build nem dependências.
